@@ -215,7 +215,7 @@ def ol_query(pub, lang, patterns, pages=4):
             break
     return out
 
-def ol_enrich(docs, cap=1500):
+def ol_enrich(docs, cap=7000):
     n = 0
     for d in sorted(docs, key=lambda x: -x["first_publish_year"]):
         if n >= cap or out_of_time():
@@ -264,7 +264,7 @@ GENERIC = ['subject:"Fantasy / Epic"', 'subject:"Fantasy / Dark Fantasy"', 'subj
 
 def main():
     os.makedirs(DATA, exist_ok=True)
-    pubs = load_publishers()
+    pubs = sorted(load_publishers(), key=lambda x: x[0] != "it")
     patterns = [re.compile(r"\b" + re.escape(norm(n)) + r"\b") for _, n in pubs]
     store = {}
     path = os.path.join(DATA, "catalog.json")
@@ -278,7 +278,7 @@ def main():
     for lang, name in pubs:
         if out_of_time() or not gb_ok:
             break
-        docs, gb_ok = gb_query('subject:fantasy inpublisher:"%s"' % name, lang, patterns=patterns)
+        docs, gb_ok = gb_query('subject:fantasy inpublisher:"%s"' % name, lang, pages=8 if lang == "it" else 4, patterns=patterns)
         found += docs
         log("Google Books", lang, name, "->", len(docs))
     # 2) Google Books, per sottogenere
@@ -286,7 +286,7 @@ def main():
         for lang in ("en", "it"):
             if out_of_time() or not gb_ok:
                 break
-            docs, gb_ok = gb_query(q, lang, pages=6, patterns=patterns)
+            docs, gb_ok = gb_query(q, lang, pages=4, patterns=patterns)
             found += docs
             log("Google Books", lang, q, "->", len(docs))
     if not gb_ok:
@@ -325,7 +325,7 @@ def main():
            "In italiano: %d" % meta["italiano"], "Pubblicati dal 2020: %d" % meta["dal_2020"],
            "Young adult: %d" % meta["ya"], "", "## Scartati o segnalati"]
     rep += ["- %s: %d" % (k, v) for k, v in sorted(reasons.items(), key=lambda x: -x[1])]
-    rep += ["", "## Registro", ""] + ["    " + l for l in LOG[-200:]]
+    rep += ["", "## Registro", ""] + ["    " + l for l in LOG[-400:]]
     open(os.path.join(DATA, "report.md"), "w", encoding="utf-8").write("\n".join(rep))
     log("FINITO:", meta)
 

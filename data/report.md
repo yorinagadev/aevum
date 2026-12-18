@@ -1,15 +1,15 @@
 # Rapporto catalogo 2026-12-18
 
-Libri nel catalogo: 9163
-In italiano: 196
+Libri nel catalogo: 9164
+In italiano: 197
 Pubblicati dal 2020: 966
 Young adult: 751
 
 ## Scartati o segnalati
-- senza trama (tenuto, ma non in Scopri): 8587
+- senza trama (tenuto, ma non in Scopri): 6235
 - bambini / middle grade: 2293
 - fumetti / manga / light novel: 760
-- antologie / raccolte / saggi: 446
+- antologie / raccolte / saggi: 445
 - non fantasy (saggi ecc.): 85
 - manuali GdR / librogame: 65
 - tie-in non fantasy: 38
@@ -18,17 +18,250 @@ Young adult: 751
 
 ## Registro
 
-    libri gia' presenti: 0
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
-      (limite richieste, aspetto) www.googleapis.com
+    libri gia' presenti: 9163
+    Google Books it Mondadori -> 0
+    Google Books it Arnoldo Mondadori -> 0
+    Google Books it Oscar Mondadori -> 0
+    Google Books it Fanucci -> 0
+    Google Books it Editrice Nord -> 0
+    Google Books it Nord -> 0
+    Google Books it Sperling & Kupfer -> 0
+    Google Books it Salani -> 0
+    Google Books it Rizzoli -> 0
+    Google Books it Einaudi -> 0
+    Google Books it Bompiani -> 0
+    Google Books it Longanesi -> 0
+    Google Books it Gargoyle -> 0
+    Google Books it Armenia -> 0
+    Google Books it Newton Compton -> 0
+    Google Books it Fazi -> 0
+    Google Books it DeA Planeta -> 0
+    Google Books it Giunti -> 0
+    Google Books it Piemme -> 0
+    Google Books it Edizioni Piemme -> 0
+    Google Books it Fabbri -> 0
+    Google Books it Leggereditore -> 0
+    Google Books it Zona 42 -> 0
+    Google Books it Delos -> 0
+    Google Books it Delos Digital -> 0
+    Google Books it Neri Pozza -> 0
+    Google Books it Marsilio -> 0
+    Google Books it Feltrinelli -> 0
+    Google Books it Il Saggiatore -> 0
+    Google Books it Sur -> 0
+    Google Books it E/O -> 0
+    Google Books it Sellerio -> 0
+    Google Books it Mursia -> 0
+    Google Books it Multiplayer Edizioni -> 0
+    Google Books it Mondadori Libri -> 0
+    Google Books it Rizzoli Libri -> 0
+    Google Books it Rizzoli Lizard -> 0
+    Google Books it Bur -> 0
+    Google Books it Magazzini Salani -> 0
+    Google Books it Adriano Salani -> 0
+    Google Books it TEA -> 0
+    Google Books it Tre60 -> 0
+    Google Books it Corbaccio -> 0
+    Google Books it Garzanti -> 0
+    Google Books it Guanda -> 0
+    Google Books it Ponte alle Grazie -> 0
+    Google Books it Casini -> 0
+    Google Books it Edizioni Più -> 0
+    Google Books it Edizioni EL -> 0
+    Google Books it Edizioni Sonda -> 0
+    Google Books it Eclissi -> 0
+    Google Books it Plesio -> 0
+    Google Books it Dark Zone -> 0
+    Google Books it Asengard -> 0
+    Google Books it Mondadori Electa -> 0
+    Google Books it Editoriale Nord -> 0
+    Google Books it Urania -> 0
+    Google Books it Mondadori Strade Blu -> 0
+    Google Books it Rizzoli Fantasy -> 0
+    Google Books it Salani Editore -> 0
+    Google Books it Mondolibri -> 0
+    Google Books it Fanucci Editore -> 0
+    Google Books it Armenia Editore -> 0
+    Google Books it Newton & Compton -> 0
     Google Books en Tor -> 0
-    ATTENZIONE: Google Books ha rifiutato le richieste (serve una chiave gratuita, vedi README).
+    Google Books en Tor Books -> 0
+    Google Books en Tor Teen -> 0
+    Google Books en DAW -> 0
+    Google Books en DAW Books -> 0
+    Google Books en Del Rey -> 0
+    Google Books en Ace -> 0
+    Google Books en Roc -> 0
+    Google Books en Orbit -> 0
+    Google Books en Gollancz -> 0
+    Google Books en Harper Voyager -> 0
+    Google Books en HarperVoyager -> 0
+    Google Books en HarperCollins -> 0
+    Google Books en Voyager -> 0
+    Google Books en Bantam -> 0
+    Google Books en Spectra -> 0
+    Google Books en Ballantine -> 0
+    Google Books en Baen -> 0
+    Google Books en Angry Robot -> 0
+    Google Books en Solaris -> 0
+    Google Books en Titan Books -> 0
+    Google Books en Penguin -> 0
+    Google Books en Berkley -> 0
+    Google Books en Viking -> 0
+    Google Books en Putnam -> 0
+    Google Books en Pocket Books -> 0
+    Google Books en Gallery Books -> 0
+    Google Books en Saga Press -> 0
+    Google Books en Simon & Schuster -> 0
+    Google Books en Atria -> 0
+    Google Books en Bloomsbury -> 0
+    Google Books en Hodder -> 0
+    Google Books en Hodder & Stoughton -> 0
+    Google Books en Headline -> 0
+    Google Books en Little, Brown -> 0
+    Google Books en Pan Macmillan -> 0
+    Google Books en Macmillan -> 0
+    Google Books en St. Martin's -> 0
+    Google Books en Tom Doherty Associates -> 0
+    Google Books en Random House -> 0
+    Google Books en Doubleday -> 0
+    Google Books en Knopf -> 0
+    Google Books en Hachette -> 0
+    Google Books en Grand Central -> 0
+    Google Books en Forever -> 0
+    Google Books en Berkley Jove -> 0
+    Google Books en Jove -> 0
+    Google Books en Harlequin -> 0
+    Google Books en Mira -> 0
+    Google Books en Luna -> 0
+    Google Books en Avon -> 0
+    Google Books en William Morrow -> 0
+    Google Books en Del Rey Books -> 0
+    Google Books en Head of Zeus -> 0
+    Google Books en Rebellion -> 0
+    Google Books en Abaddon -> 0
+    Google Books en Jo Fletcher Books -> 0
+    Google Books en Quercus -> 0
+    Google Books en Canongate -> 0
+    Google Books en Corvus -> 0
+    Google Books en Atlantic Books -> 0
+    Google Books en Allen & Unwin -> 0
+    Google Books en Transworld -> 0
+    Google Books en Corgi -> 0
+    Google Books en Bantam Press -> 0
+    Google Books en Sphere -> 0
+    Google Books en Little Brown Book Group -> 0
+    Google Books en Michael Joseph -> 0
+    Google Books en Wizards of the Coast -> 0
+    Google Books en Black Library -> 0
+    Google Books en Aconyte -> 0
+    Google Books en Subterranean Press -> 0
+    Google Books en Night Shade Books -> 0
+    Google Books en Prime Books -> 0
+    Google Books en Small Beer Press -> 0
+    Google Books en Tachyon -> 0
+    Google Books en Sourcebooks -> 0
+    Google Books en Entangled -> 0
+    Google Books en Red Tower -> 0
+    Google Books en Bramble -> 0
+    Google Books en Tordotcom -> 0
+    Google Books en Redhook -> 0
+    Google Books en Daw Books -> 0
+    Google Books en Ace Books -> 0
+    Google Books en Roc Books -> 0
+    Google Books en Voyager Books -> 0
+    Google Books en Gollancz Books -> 0
+    Google Books en Flame Tree -> 0
+    Google Books en Newcon Press -> 0
+    Google Books en Fairwood Press -> 0
+    Google Books en Zeno -> 0
+    Google Books en subject:"Fantasy / Epic" -> 0
+    Google Books it subject:"Fantasy / Epic" -> 0
+    Google Books en subject:"Fantasy / Dark Fantasy" -> 0
+    Google Books it subject:"Fantasy / Dark Fantasy" -> 0
+    Google Books en subject:"Fantasy / Paranormal" -> 0
+    Google Books it subject:"Fantasy / Paranormal" -> 0
+    Google Books en subject:"Fantasy / Romance" -> 0
+    Google Books it subject:"Fantasy / Romance" -> 0
+    Google Books en subject:"Fantasy / Action & Adventure" -> 0
+    Google Books it subject:"Fantasy / Action & Adventure" -> 0
+    Google Books en subject:"Fantasy / Historical" -> 0
+    Google Books it subject:"Fantasy / Historical" -> 0
+    Google Books en subject:"Fantasy / Contemporary" -> 0
+    Google Books it subject:"Fantasy / Contemporary" -> 0
+    Google Books en subject:"Fantasy / Humorous" -> 0
+    Google Books it subject:"Fantasy / Humorous" -> 0
+    Google Books en subject:"Fantasy / Arthurian" -> 0
+    Google Books it subject:"Fantasy / Arthurian" -> 0
+    Google Books en subject:"Fantasy / Urban" -> 0
+    Google Books it subject:"Fantasy / Urban" -> 0
+    Google Books en subject:"Fantasy / Fairy Tales" -> 0
+    Google Books it subject:"Fantasy / Fairy Tales" -> 0
+    Google Books en subject:"Fantasy / Wizards & Witches" -> 0
+    Google Books it subject:"Fantasy / Wizards & Witches" -> 0
+    Open Library it Mondadori -> 128
+    Open Library it Arnoldo Mondadori -> 12
+    Open Library it Oscar Mondadori -> 11
+    Open Library it Fanucci -> 17
+    Open Library it Editrice Nord -> 5
+    Open Library it Nord -> 18
+    Open Library it Sperling & Kupfer -> 16
+    Open Library it Salani -> 20
+    Open Library it Rizzoli -> 22
+    Open Library it Einaudi -> 14
+    Open Library it Bompiani -> 25
+    Open Library it Longanesi -> 7
+    Open Library it Gargoyle -> 3
+    Open Library it Armenia -> 4
+    Open Library it Newton Compton -> 5
+    Open Library it Fazi -> 3
+    Open Library it DeA Planeta -> 1
+    Open Library it Giunti -> 15
+    Open Library it Piemme -> 11
+    Open Library it Edizioni Piemme -> 0
+    Open Library it Fabbri -> 15
+    Open Library it Leggereditore -> 0
+    Open Library it Zona 42 -> 1
+    Open Library it Delos -> 1
+    Open Library it Delos Digital -> 0
+    Open Library it Neri Pozza -> 0
+    Open Library it Marsilio -> 3
+    Open Library it Feltrinelli -> 13
+    Open Library it Il Saggiatore -> 1
+    Open Library it Sur -> 1
+    Open Library it E/O -> 0
+    Open Library it Sellerio -> 2
+    Open Library it Mursia -> 6
+    Open Library it Multiplayer Edizioni -> 0
+    Open Library it Mondadori Libri -> 1
+    Open Library it Rizzoli Libri -> 0
+    Open Library it Rizzoli Lizard -> 0
+    Open Library it Bur -> 6
+    Open Library it Magazzini Salani -> 1
+    Open Library it Adriano Salani -> 1
+    Open Library it TEA -> 11
+    Open Library it Tre60 -> 0
+    Open Library it Corbaccio -> 0
+    Open Library it Garzanti -> 7
+    Open Library it Guanda -> 1
+    Open Library it Ponte alle Grazie -> 2
+    Open Library it Casini -> 0
+    Open Library it Edizioni Più -> 0
+    Open Library it Edizioni EL -> 0
+    Open Library it Edizioni Sonda -> 0
+    Open Library it Eclissi -> 0
+    Open Library it Plesio -> 0
+    Open Library it Dark Zone -> 0
+    Open Library it Asengard -> 0
+    Open Library it Mondadori Electa -> 0
+    Open Library it Editoriale Nord -> 0
+    Open Library it Urania -> 2
+    Open Library it Mondadori Strade Blu -> 0
+    Open Library it Rizzoli Fantasy -> 0
+    Open Library it Salani Editore -> 3
+    Open Library it Mondolibri -> 1
+    Open Library it Fanucci Editore -> 1
+    Open Library it Armenia Editore -> 0
+    Open Library it Newton & Compton -> 1
     Open Library en Tor -> 399
     Open Library en Tor Books -> 400
     Open Library en Tor Teen -> 60
@@ -120,69 +353,6 @@ Young adult: 751
     Open Library en Newcon Press -> 1
     Open Library en Fairwood Press -> 19
     Open Library en Zeno -> 0
-    Open Library it Mondadori -> 128
-    Open Library it Arnoldo Mondadori -> 12
-    Open Library it Oscar Mondadori -> 11
-    Open Library it Fanucci -> 17
-    Open Library it Editrice Nord -> 5
-    Open Library it Nord -> 18
-    Open Library it Sperling & Kupfer -> 16
-    Open Library it Salani -> 20
-    Open Library it Rizzoli -> 22
-    Open Library it Einaudi -> 14
-    Open Library it Bompiani -> 25
-    Open Library it Longanesi -> 7
-    Open Library it Gargoyle -> 3
-    Open Library it Armenia -> 4
-    Open Library it Newton Compton -> 5
-    Open Library it Fazi -> 3
-    Open Library it DeA Planeta -> 1
-    Open Library it Giunti -> 15
-    Open Library it Piemme -> 11
-    Open Library it Edizioni Piemme -> 0
-    Open Library it Fabbri -> 15
-    Open Library it Leggereditore -> 0
-    Open Library it Zona 42 -> 1
-    Open Library it Delos -> 1
-    Open Library it Delos Digital -> 0
-    Open Library it Neri Pozza -> 0
-    Open Library it Marsilio -> 3
-    Open Library it Feltrinelli -> 13
-    Open Library it Il Saggiatore -> 1
-    Open Library it Sur -> 1
-    Open Library it E/O -> 0
-    Open Library it Sellerio -> 2
-    Open Library it Mursia -> 6
-    Open Library it Multiplayer Edizioni -> 0
-    Open Library it Mondadori Libri -> 1
-    Open Library it Rizzoli Libri -> 0
-    Open Library it Rizzoli Lizard -> 0
-    Open Library it Bur -> 6
-    Open Library it Magazzini Salani -> 1
-    Open Library it Adriano Salani -> 1
-    Open Library it TEA -> 11
-    Open Library it Tre60 -> 0
-    Open Library it Corbaccio -> 0
-    Open Library it Garzanti -> 7
-    Open Library it Guanda -> 1
-    Open Library it Ponte alle Grazie -> 2
-    Open Library it Casini -> 0
-    Open Library it Edizioni Più -> 0
-    Open Library it Edizioni EL -> 0
-    Open Library it Edizioni Sonda -> 0
-    Open Library it Eclissi -> 0
-    Open Library it Plesio -> 0
-    Open Library it Dark Zone -> 0
-    Open Library it Asengard -> 0
-    Open Library it Mondadori Electa -> 0
-    Open Library it Editoriale Nord -> 0
-    Open Library it Urania -> 2
-    Open Library it Mondadori Strade Blu -> 0
-    Open Library it Rizzoli Fantasy -> 0
-    Open Library it Salani Editore -> 3
-    Open Library it Mondolibri -> 1
-    Open Library it Fanucci Editore -> 1
-    Open Library it Armenia Editore -> 0
-    Open Library it Newton & Compton -> 1
     libri trovati in questo giro (prima della pulizia): 19400
-    descrizioni aggiunte da Open Library (tentativi): 1500
+      errore di rete: HTTPSConnectionPool(host='openlibrary.org', port=443): Read timed out. (read tim
+    descrizioni aggiunte da Open Library (tentativi): 7000

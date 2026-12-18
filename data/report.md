@@ -1,203 +1,268 @@
 # Rapporto catalogo 2026-12-18
 
-Libri nel catalogo: 9164
-In italiano: 197
-Pubblicati dal 2020: 966
-Young adult: 751
+Libri nel catalogo: 9508
+In italiano: 200
+Pubblicati dal 2020: 987
+Young adult: 765
 
 ## Scartati o segnalati
-- senza trama (tenuto, ma non in Scopri): 6235
-- bambini / middle grade: 2293
-- fumetti / manga / light novel: 760
-- antologie / raccolte / saggi: 445
-- non fantasy (saggi ecc.): 85
+- senza trama (tenuto, ma non in Scopri): 5105
+- non fantasy (saggi ecc.): 2556
+- bambini / middle grade: 2332
+- fumetti / manga / light novel: 887
+- antologie / raccolte / saggi: 451
+- self-publishing: 106
 - manuali GdR / librogame: 65
-- tie-in non fantasy: 38
-- non fantasy (fantascienza): 3
-- audio: 2
+- tie-in non fantasy: 49
+- audio: 6
+- non fantasy (fantascienza): 4
+- self-publishing / solo digitale: 2
 
 ## Registro
 
-    libri gia' presenti: 9163
-    Google Books it Mondadori -> 0
-    Google Books it Arnoldo Mondadori -> 0
-    Google Books it Oscar Mondadori -> 0
-    Google Books it Fanucci -> 0
-    Google Books it Editrice Nord -> 0
-    Google Books it Nord -> 0
-    Google Books it Sperling & Kupfer -> 0
-    Google Books it Salani -> 0
-    Google Books it Rizzoli -> 0
-    Google Books it Einaudi -> 0
-    Google Books it Bompiani -> 0
-    Google Books it Longanesi -> 0
-    Google Books it Gargoyle -> 0
-    Google Books it Armenia -> 0
-    Google Books it Newton Compton -> 0
-    Google Books it Fazi -> 0
-    Google Books it DeA Planeta -> 0
-    Google Books it Giunti -> 0
-    Google Books it Piemme -> 0
-    Google Books it Edizioni Piemme -> 0
-    Google Books it Fabbri -> 0
-    Google Books it Leggereditore -> 0
-    Google Books it Zona 42 -> 0
-    Google Books it Delos -> 0
-    Google Books it Delos Digital -> 0
-    Google Books it Neri Pozza -> 0
-    Google Books it Marsilio -> 0
-    Google Books it Feltrinelli -> 0
-    Google Books it Il Saggiatore -> 0
-    Google Books it Sur -> 0
-    Google Books it E/O -> 0
-    Google Books it Sellerio -> 0
-    Google Books it Mursia -> 0
-    Google Books it Multiplayer Edizioni -> 0
-    Google Books it Mondadori Libri -> 0
-    Google Books it Rizzoli Libri -> 0
-    Google Books it Rizzoli Lizard -> 0
-    Google Books it Bur -> 0
-    Google Books it Magazzini Salani -> 0
-    Google Books it Adriano Salani -> 0
-    Google Books it TEA -> 0
-    Google Books it Tre60 -> 0
-    Google Books it Corbaccio -> 0
-    Google Books it Garzanti -> 0
-    Google Books it Guanda -> 0
-    Google Books it Ponte alle Grazie -> 0
-    Google Books it Casini -> 0
-    Google Books it Edizioni Più -> 0
-    Google Books it Edizioni EL -> 0
-    Google Books it Edizioni Sonda -> 0
-    Google Books it Eclissi -> 0
-    Google Books it Plesio -> 0
-    Google Books it Dark Zone -> 0
-    Google Books it Asengard -> 0
-    Google Books it Mondadori Electa -> 0
-    Google Books it Editoriale Nord -> 0
-    Google Books it Urania -> 0
-    Google Books it Mondadori Strade Blu -> 0
-    Google Books it Rizzoli Fantasy -> 0
-    Google Books it Salani Editore -> 0
-    Google Books it Mondolibri -> 0
-    Google Books it Fanucci Editore -> 0
-    Google Books it Armenia Editore -> 0
-    Google Books it Newton & Compton -> 0
-    Google Books en Tor -> 0
-    Google Books en Tor Books -> 0
-    Google Books en Tor Teen -> 0
-    Google Books en DAW -> 0
-    Google Books en DAW Books -> 0
-    Google Books en Del Rey -> 0
-    Google Books en Ace -> 0
-    Google Books en Roc -> 0
-    Google Books en Orbit -> 0
-    Google Books en Gollancz -> 0
-    Google Books en Harper Voyager -> 0
-    Google Books en HarperVoyager -> 0
-    Google Books en HarperCollins -> 0
-    Google Books en Voyager -> 0
-    Google Books en Bantam -> 0
-    Google Books en Spectra -> 0
-    Google Books en Ballantine -> 0
-    Google Books en Baen -> 0
-    Google Books en Angry Robot -> 0
-    Google Books en Solaris -> 0
-    Google Books en Titan Books -> 0
-    Google Books en Penguin -> 0
-    Google Books en Berkley -> 0
-    Google Books en Viking -> 0
-    Google Books en Putnam -> 0
-    Google Books en Pocket Books -> 0
-    Google Books en Gallery Books -> 0
-    Google Books en Saga Press -> 0
-    Google Books en Simon & Schuster -> 0
-    Google Books en Atria -> 0
-    Google Books en Bloomsbury -> 0
-    Google Books en Hodder -> 0
-    Google Books en Hodder & Stoughton -> 0
-    Google Books en Headline -> 0
-    Google Books en Little, Brown -> 0
-    Google Books en Pan Macmillan -> 0
-    Google Books en Macmillan -> 0
-    Google Books en St. Martin's -> 0
-    Google Books en Tom Doherty Associates -> 0
-    Google Books en Random House -> 0
-    Google Books en Doubleday -> 0
-    Google Books en Knopf -> 0
-    Google Books en Hachette -> 0
-    Google Books en Grand Central -> 0
-    Google Books en Forever -> 0
-    Google Books en Berkley Jove -> 0
-    Google Books en Jove -> 0
-    Google Books en Harlequin -> 0
-    Google Books en Mira -> 0
-    Google Books en Luna -> 0
-    Google Books en Avon -> 0
-    Google Books en William Morrow -> 0
-    Google Books en Del Rey Books -> 0
-    Google Books en Head of Zeus -> 0
-    Google Books en Rebellion -> 0
-    Google Books en Abaddon -> 0
-    Google Books en Jo Fletcher Books -> 0
-    Google Books en Quercus -> 0
-    Google Books en Canongate -> 0
-    Google Books en Corvus -> 0
-    Google Books en Atlantic Books -> 0
-    Google Books en Allen & Unwin -> 0
-    Google Books en Transworld -> 0
-    Google Books en Corgi -> 0
-    Google Books en Bantam Press -> 0
-    Google Books en Sphere -> 0
-    Google Books en Little Brown Book Group -> 0
-    Google Books en Michael Joseph -> 0
-    Google Books en Wizards of the Coast -> 0
-    Google Books en Black Library -> 0
-    Google Books en Aconyte -> 0
-    Google Books en Subterranean Press -> 0
-    Google Books en Night Shade Books -> 0
-    Google Books en Prime Books -> 0
-    Google Books en Small Beer Press -> 0
-    Google Books en Tachyon -> 0
-    Google Books en Sourcebooks -> 0
-    Google Books en Entangled -> 0
-    Google Books en Red Tower -> 0
-    Google Books en Bramble -> 0
-    Google Books en Tordotcom -> 0
-    Google Books en Redhook -> 0
-    Google Books en Daw Books -> 0
-    Google Books en Ace Books -> 0
-    Google Books en Roc Books -> 0
-    Google Books en Voyager Books -> 0
-    Google Books en Gollancz Books -> 0
-    Google Books en Flame Tree -> 0
-    Google Books en Newcon Press -> 0
-    Google Books en Fairwood Press -> 0
-    Google Books en Zeno -> 0
-    Google Books en subject:"Fantasy / Epic" -> 0
-    Google Books it subject:"Fantasy / Epic" -> 0
-    Google Books en subject:"Fantasy / Dark Fantasy" -> 0
-    Google Books it subject:"Fantasy / Dark Fantasy" -> 0
-    Google Books en subject:"Fantasy / Paranormal" -> 0
-    Google Books it subject:"Fantasy / Paranormal" -> 0
-    Google Books en subject:"Fantasy / Romance" -> 0
-    Google Books it subject:"Fantasy / Romance" -> 0
-    Google Books en subject:"Fantasy / Action & Adventure" -> 0
-    Google Books it subject:"Fantasy / Action & Adventure" -> 0
-    Google Books en subject:"Fantasy / Historical" -> 0
-    Google Books it subject:"Fantasy / Historical" -> 0
-    Google Books en subject:"Fantasy / Contemporary" -> 0
-    Google Books it subject:"Fantasy / Contemporary" -> 0
-    Google Books en subject:"Fantasy / Humorous" -> 0
-    Google Books it subject:"Fantasy / Humorous" -> 0
-    Google Books en subject:"Fantasy / Arthurian" -> 0
-    Google Books it subject:"Fantasy / Arthurian" -> 0
-    Google Books en subject:"Fantasy / Urban" -> 0
-    Google Books it subject:"Fantasy / Urban" -> 0
-    Google Books en subject:"Fantasy / Fairy Tales" -> 0
-    Google Books it subject:"Fantasy / Fairy Tales" -> 0
-    Google Books en subject:"Fantasy / Wizards & Witches" -> 0
-    Google Books it subject:"Fantasy / Wizards & Witches" -> 0
+    Google Books en subject:fantasy dragon -> 168
+    Google Books en subject:fantasy magic -> 143
+    Google Books en subject:fantasy wizard -> 153
+    Google Books en subject:fantasy witch -> 139
+    Google Books en subject:fantasy elves -> 134
+    Google Books en subject:fantasy kingdom -> 139
+    Google Books en subject:fantasy vampire -> 166
+    Google Books en subject:fantasy werewolf -> 126
+    Google Books en subject:fantasy sword -> 158
+    Google Books en subject:fantasy prophecy -> 136
+    Google Books en subject:fantasy war -> 104
+    Google Books en subject:fantasy princess -> 131
+    Google Books en subject:fantasy king -> 95
+    Google Books en subject:fantasy darkness -> 128
+    Google Books en subject:fantasy fae -> 174
+    Google Books en subject:fantasy demon -> 141
+    Google Books en subject:fantasy quest -> 175
+    Google Books en subject:fantasy curse -> 142
+    Google Books en subject:fantasy assassin -> 156
+    Google Books en subject:fantasy island -> 97
+    Google Books en subject:fantasy forest -> 110
+    Google Books en subject:fantasy empire -> 116
+    Google Books en subject:fantasy thief -> 115
+    Google Books en subject:fantasy novel -> 168
+    Google Books it subject:fantasy inpublisher:"Mondadori" -> 1
+    Google Books it subject:fantasy inpublisher:"Arnoldo Mondadori" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Oscar Mondadori")
+    Google Books it subject:fantasy inpublisher:"Oscar Mondadori" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Fanucci")
+    Google Books it subject:fantasy inpublisher:"Fanucci" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Editrice Nord")
+    Google Books it subject:fantasy inpublisher:"Editrice Nord" -> 0
+    Google Books it subject:fantasy inpublisher:"Nord" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Sperling & Kupfer")
+    Google Books it subject:fantasy inpublisher:"Sperling & Kupfer" -> 0
+    Google Books it subject:fantasy inpublisher:"Salani" -> 1
+    Google Books it subject:fantasy inpublisher:"Rizzoli" -> 1
+    Google Books it subject:fantasy inpublisher:"Einaudi" -> 0
+    Google Books it subject:fantasy inpublisher:"Bompiani" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Longanesi")
+    Google Books it subject:fantasy inpublisher:"Longanesi" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Gargoyle")
+    Google Books it subject:fantasy inpublisher:"Gargoyle" -> 0
+    Google Books it subject:fantasy inpublisher:"Armenia" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Newton Compton")
+    Google Books it subject:fantasy inpublisher:"Newton Compton" -> 0
+    Google Books it subject:fantasy inpublisher:"Fazi" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"DeA Planeta")
+    Google Books it subject:fantasy inpublisher:"DeA Planeta" -> 0
+    Google Books it subject:fantasy inpublisher:"Giunti" -> 2
+    Google Books it subject:fantasy inpublisher:"Piemme" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Edizioni Piemme")
+    Google Books it subject:fantasy inpublisher:"Edizioni Piemme" -> 0
+    Google Books it subject:fantasy inpublisher:"Fabbri" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Leggereditore")
+    Google Books it subject:fantasy inpublisher:"Leggereditore" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Zona 42")
+    Google Books it subject:fantasy inpublisher:"Zona 42" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Delos")
+    Google Books it subject:fantasy inpublisher:"Delos" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Delos Digital")
+    Google Books it subject:fantasy inpublisher:"Delos Digital" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Neri Pozza")
+    Google Books it subject:fantasy inpublisher:"Neri Pozza" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Marsilio")
+    Google Books it subject:fantasy inpublisher:"Marsilio" -> 0
+    Google Books it subject:fantasy inpublisher:"Feltrinelli" -> 1
+    Google Books it subject:fantasy inpublisher:"Il Saggiatore" -> 0
+    Google Books it subject:fantasy inpublisher:"Sur" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"E/O")
+    Google Books it subject:fantasy inpublisher:"E/O" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Sellerio")
+    Google Books it subject:fantasy inpublisher:"Sellerio" -> 0
+    Google Books it subject:fantasy inpublisher:"Mursia" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Multiplayer Edizioni")
+    Google Books it subject:fantasy inpublisher:"Multiplayer Edizioni" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Mondadori Libri")
+    Google Books it subject:fantasy inpublisher:"Mondadori Libri" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Rizzoli Libri")
+    Google Books it subject:fantasy inpublisher:"Rizzoli Libri" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Rizzoli Lizard")
+    Google Books it subject:fantasy inpublisher:"Rizzoli Lizard" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Bur")
+    Google Books it subject:fantasy inpublisher:"Bur" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Magazzini Salani")
+    Google Books it subject:fantasy inpublisher:"Magazzini Salani" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Adriano Salani")
+    Google Books it subject:fantasy inpublisher:"Adriano Salani" -> 0
+    Google Books it subject:fantasy inpublisher:"TEA" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Tre60")
+    Google Books it subject:fantasy inpublisher:"Tre60" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Corbaccio")
+    Google Books it subject:fantasy inpublisher:"Corbaccio" -> 0
+    Google Books it subject:fantasy inpublisher:"Garzanti" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Guanda")
+    Google Books it subject:fantasy inpublisher:"Guanda" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Ponte alle Grazie")
+    Google Books it subject:fantasy inpublisher:"Ponte alle Grazie" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Casini")
+    Google Books it subject:fantasy inpublisher:"Casini" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Edizioni Più")
+    Google Books it subject:fantasy inpublisher:"Edizioni Più" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Edizioni EL")
+    Google Books it subject:fantasy inpublisher:"Edizioni EL" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Edizioni Sonda")
+    Google Books it subject:fantasy inpublisher:"Edizioni Sonda" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Eclissi")
+    Google Books it subject:fantasy inpublisher:"Eclissi" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Plesio")
+    Google Books it subject:fantasy inpublisher:"Plesio" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Dark Zone")
+    Google Books it subject:fantasy inpublisher:"Dark Zone" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Asengard")
+    Google Books it subject:fantasy inpublisher:"Asengard" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Mondadori Electa")
+    Google Books it subject:fantasy inpublisher:"Mondadori Electa" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Editoriale Nord")
+    Google Books it subject:fantasy inpublisher:"Editoriale Nord" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Urania")
+    Google Books it subject:fantasy inpublisher:"Urania" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Mondadori Strade Blu")
+    Google Books it subject:fantasy inpublisher:"Mondadori Strade Blu" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Rizzoli Fantasy")
+    Google Books it subject:fantasy inpublisher:"Rizzoli Fantasy" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Salani Editore")
+    Google Books it subject:fantasy inpublisher:"Salani Editore" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Mondolibri")
+    Google Books it subject:fantasy inpublisher:"Mondolibri" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Fanucci Editore")
+    Google Books it subject:fantasy inpublisher:"Fanucci Editore" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Armenia Editore")
+    Google Books it subject:fantasy inpublisher:"Armenia Editore" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Newton & Compton")
+    Google Books it subject:fantasy inpublisher:"Newton & Compton" -> 0
+    Google Books en subject:fantasy inpublisher:"Tor" -> 53
+    Google Books en subject:fantasy inpublisher:"Tor Books" -> 1
+    Google Books en subject:fantasy inpublisher:"Tor Teen" -> 2
+    Google Books en subject:fantasy inpublisher:"DAW" -> 24
+    Google Books en subject:fantasy inpublisher:"DAW Books" -> 25
+    Google Books en subject:fantasy inpublisher:"Del Rey" -> 15
+    Google Books en subject:fantasy inpublisher:"Ace" -> 33
+    Google Books en subject:fantasy inpublisher:"Roc" -> 21
+    Google Books en subject:fantasy inpublisher:"Orbit" -> 30
+    Google Books en subject:fantasy inpublisher:"Gollancz" -> 10
+    Google Books en subject:fantasy inpublisher:"Harper Voyager" -> 14
+    Google Books en subject:fantasy inpublisher:"HarperVoyager" -> 4
+    Google Books en subject:fantasy inpublisher:"HarperCollins" -> 16
+    Google Books en subject:fantasy inpublisher:"Voyager" -> 34
+    Google Books en subject:fantasy inpublisher:"Bantam" -> 23
+    Google Books en subject:fantasy inpublisher:"Spectra" -> 1
+    Google Books en subject:fantasy inpublisher:"Ballantine" -> 19
+    Google Books en subject:fantasy inpublisher:"Baen" -> 24
+    Google Books en subject:fantasy inpublisher:"Angry Robot" -> 3
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Solaris")
+    Google Books en subject:fantasy inpublisher:"Solaris" -> 0
+    Google Books en subject:fantasy inpublisher:"Titan Books" -> 3
+    Google Books en subject:fantasy inpublisher:"Penguin" -> 10
+    Google Books en subject:fantasy inpublisher:"Berkley" -> 37
+    Google Books en subject:fantasy inpublisher:"Viking" -> 28
+    Google Books en subject:fantasy inpublisher:"Putnam" -> 25
+    Google Books en subject:fantasy inpublisher:"Pocket Books" -> 11
+    Google Books en subject:fantasy inpublisher:"Gallery Books" -> 4
+    Google Books en subject:fantasy inpublisher:"Saga Press" -> 0
+    Google Books en subject:fantasy inpublisher:"Simon & Schuster" -> 12
+    Google Books en subject:fantasy inpublisher:"Atria" -> 0
+    Google Books en subject:fantasy inpublisher:"Bloomsbury" -> 48
+    Google Books en subject:fantasy inpublisher:"Hodder" -> 25
+    Google Books en subject:fantasy inpublisher:"Hodder & Stoughton" -> 14
+    Google Books en subject:fantasy inpublisher:"Headline" -> 15
+    Google Books en subject:fantasy inpublisher:"Little, Brown" -> 7
+    Google Books en subject:fantasy inpublisher:"Pan Macmillan" -> 26
+    Google Books en subject:fantasy inpublisher:"Macmillan" -> 8
+    Google Books en subject:fantasy inpublisher:"St. Martin's" -> 28
+    Google Books en subject:fantasy inpublisher:"Tom Doherty Associates" -> 50
+    Google Books en subject:fantasy inpublisher:"Random House" -> 16
+    Google Books en subject:fantasy inpublisher:"Doubleday" -> 25
+    Google Books en subject:fantasy inpublisher:"Knopf" -> 23
+    Google Books en subject:fantasy inpublisher:"Hachette" -> 10
+    Google Books en subject:fantasy inpublisher:"Grand Central" -> 3
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Forever")
+    Google Books en subject:fantasy inpublisher:"Forever" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Berkley Jove")
+    Google Books en subject:fantasy inpublisher:"Berkley Jove" -> 0
+    Google Books en subject:fantasy inpublisher:"Jove" -> 1
+    Google Books en subject:fantasy inpublisher:"Harlequin" -> 41
+    Google Books en subject:fantasy inpublisher:"Mira" -> 9
+    Google Books en subject:fantasy inpublisher:"Luna" -> 5
+    Google Books en subject:fantasy inpublisher:"Avon" -> 11
+    Google Books en subject:fantasy inpublisher:"William Morrow" -> 1
+    Google Books en subject:fantasy inpublisher:"Del Rey Books" -> 14
+    Google Books en subject:fantasy inpublisher:"Head of Zeus" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Rebellion")
+    Google Books en subject:fantasy inpublisher:"Rebellion" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Abaddon")
+    Google Books en subject:fantasy inpublisher:"Abaddon" -> 0
+    Google Books en subject:fantasy inpublisher:"Jo Fletcher Books" -> 4
+    Google Books en subject:fantasy inpublisher:"Quercus" -> 2
+    Google Books en subject:fantasy inpublisher:"Canongate" -> 2
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Corvus")
+    Google Books en subject:fantasy inpublisher:"Corvus" -> 0
+    Google Books en subject:fantasy inpublisher:"Atlantic Books" -> 1
+    Google Books en subject:fantasy inpublisher:"Allen & Unwin" -> 20
+    Google Books en subject:fantasy inpublisher:"Transworld" -> 13
+    Google Books en subject:fantasy inpublisher:"Corgi" -> 47
+    Google Books en subject:fantasy inpublisher:"Bantam Press" -> 0
+    Google Books en subject:fantasy inpublisher:"Sphere" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Little Brown Book Group")
+    Google Books en subject:fantasy inpublisher:"Little Brown Book Group" -> 0
+    Google Books en subject:fantasy inpublisher:"Michael Joseph" -> 0
+    Google Books en subject:fantasy inpublisher:"Wizards of the Coast" -> 5
+    Google Books en subject:fantasy inpublisher:"Black Library" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Aconyte")
+    Google Books en subject:fantasy inpublisher:"Aconyte" -> 0
+    Google Books en subject:fantasy inpublisher:"Subterranean Press" -> 1
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Night Shade Books")
+    Google Books en subject:fantasy inpublisher:"Night Shade Books" -> 0
+    Google Books en subject:fantasy inpublisher:"Prime Books" -> 0
+    Google Books en subject:fantasy inpublisher:"Small Beer Press" -> 0
+    Google Books en subject:fantasy inpublisher:"Tachyon" -> 0
+    Google Books en subject:fantasy inpublisher:"Sourcebooks" -> 40
+    Google Books en subject:fantasy inpublisher:"Entangled" -> 8
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Red Tower")
+    Google Books en subject:fantasy inpublisher:"Red Tower" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Bramble")
+    Google Books en subject:fantasy inpublisher:"Bramble" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Tordotcom")
+    Google Books en subject:fantasy inpublisher:"Tordotcom" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Redhook")
+    Google Books en subject:fantasy inpublisher:"Redhook" -> 0
+    Google Books en subject:fantasy inpublisher:"Daw Books" -> 26
+    Google Books en subject:fantasy inpublisher:"Ace Books" -> 35
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Roc Books")
+    Google Books en subject:fantasy inpublisher:"Roc Books" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Voyager Books")
+    Google Books en subject:fantasy inpublisher:"Voyager Books" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Gollancz Books")
+    Google Books en subject:fantasy inpublisher:"Gollancz Books" -> 0
+    Google Books en subject:fantasy inpublisher:"Flame Tree" -> 0
+    Google Books en subject:fantasy inpublisher:"Newcon Press" -> 2
+    Google Books en subject:fantasy inpublisher:"Fairwood Press" -> 0
+      (Google non ha restituito risultati per: subject:fantasy inpublisher:"Zeno")
+    Google Books en subject:fantasy inpublisher:"Zeno" -> 0
+    richieste a Google Books usate: 618
     Open Library it Mondadori -> 128
     Open Library it Arnoldo Mondadori -> 12
     Open Library it Oscar Mondadori -> 11
@@ -353,6 +418,5 @@ Young adult: 751
     Open Library en Newcon Press -> 1
     Open Library en Fairwood Press -> 19
     Open Library en Zeno -> 0
-    libri trovati in questo giro (prima della pulizia): 19400
-      errore di rete: HTTPSConnectionPool(host='openlibrary.org', port=443): Read timed out. (read tim
+    libri trovati in questo giro (prima della pulizia): 25338
     descrizioni aggiunte da Open Library (tentativi): 7000

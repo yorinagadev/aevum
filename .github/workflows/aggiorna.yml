@@ -1,0 +1,32 @@
+name: Aggiorna catalogo
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"      # ogni lunedi' alle 4 di notte (ora UTC)
+  workflow_dispatch:          # permette di farlo partire a mano
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa le librerie
+        run: pip install requests
+      - name: Costruisci il catalogo
+        run: python build_catalog.py
+        env:
+          GOOGLE_BOOKS_KEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
+      - name: Salva il risultato
+        run: |
+          git config user.name "aevum-bot"
+          git config user.email "aevum-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Aggiornamento catalogo $(date +%F)"
+          git push

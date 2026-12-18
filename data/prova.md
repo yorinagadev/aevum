@@ -31,9 +31,14 @@ motivi: {"isEbook=true": 1, "senza ISBN": 6, "ACCETTATO": 13}
 
 ## it - romanzo fantasy
 HTTP 200
-totalItems=480, restituiti=20
-motivi: {"ACCETTATO": 17, "senza ISBN": 1, "isEbook=true": 1, "senza autore": 1}
+totalItems=472, restituiti=20
+motivi: {"ACCETTATO": 17, "isEbook=true": 1, "senza ISBN": 1, "senza autore": 1}
+- Fantasy Lover | editore: None | ebook: False | 2009
 - Dictatorshop | editore: Delos Digital srl | ebook: False | 2016-09-08
 - Capitan Low | editore: Delos Digital srl | ebook: False | 2016-09-08
-- Fantasy Lover | editore: None | ebook: False | 2009
 - Nelle nebbie del tempo | editore: Delos Digital srl | ebook: False | 2015-11-24
+
+## Prova con la funzione vera dello script
+en | subject:fantasy inpublisher:"Tor Books" -> libri accettati: 6 (con trama: 6)
+it | subject:fantasy inpublisher:"Mondadori" -> libri accettati: 12 (con trama: 8)
+it | subject:"Fantasy / Epic" -> libri accettati: 14 (con trama: 14)

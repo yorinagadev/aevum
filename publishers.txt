@@ -1,0 +1,158 @@
+# Editori ammessi nel catalogo. Un editore per riga: lingua:nome  (en = inglese, it = italiano)
+# Questa lista e' anche il filtro anti self-publishing: i libri di editori NON presenti qui vengono scartati.
+# Per aggiungere un editore basta aggiungere una riga.
+en:Tor
+en:Tor Books
+en:Tor Teen
+en:DAW
+en:DAW Books
+en:Del Rey
+en:Ace
+en:Roc
+en:Orbit
+en:Gollancz
+en:Harper Voyager
+en:HarperVoyager
+en:HarperCollins
+en:Voyager
+en:Bantam
+en:Spectra
+en:Ballantine
+en:Baen
+en:Angry Robot
+en:Solaris
+en:Titan Books
+en:Penguin
+en:Berkley
+en:Viking
+en:Putnam
+en:Pocket Books
+en:Gallery Books
+en:Saga Press
+en:Simon & Schuster
+en:Atria
+en:Bloomsbury
+en:Hodder
+en:Hodder & Stoughton
+en:Headline
+en:Little, Brown
+en:Pan Macmillan
+en:Macmillan
+en:St. Martin's
+en:Tom Doherty Associates
+en:Random House
+en:Doubleday
+en:Knopf
+en:Hachette
+en:Grand Central
+en:Forever
+en:Berkley Jove
+en:Jove
+en:Harlequin
+en:Mira
+en:Luna
+en:Avon
+en:William Morrow
+en:Del Rey Books
+en:Head of Zeus
+en:Rebellion
+en:Abaddon
+en:Jo Fletcher Books
+en:Quercus
+en:Canongate
+en:Corvus
+en:Atlantic Books
+en:Allen & Unwin
+en:Transworld
+en:Corgi
+en:Bantam Press
+en:Sphere
+en:Little Brown Book Group
+en:Michael Joseph
+en:Wizards of the Coast
+en:Black Library
+en:Aconyte
+en:Subterranean Press
+en:Night Shade Books
+en:Prime Books
+en:Small Beer Press
+en:Tachyon
+en:Sourcebooks
+en:Entangled
+en:Red Tower
+en:Bramble
+en:Tordotcom
+en:Redhook
+en:Daw Books
+en:Ace Books
+en:Roc Books
+en:Voyager Books
+en:Gollancz Books
+en:Flame Tree
+en:Newcon Press
+en:Fairwood Press
+en:Zeno
+it:Mondadori
+it:Arnoldo Mondadori
+it:Oscar Mondadori
+it:Fanucci
+it:Editrice Nord
+it:Nord
+it:Sperling & Kupfer
+it:Salani
+it:Rizzoli
+it:Einaudi
+it:Bompiani
+it:Longanesi
+it:Gargoyle
+it:Armenia
+it:Newton Compton
+it:Fazi
+it:DeA Planeta
+it:Giunti
+it:Piemme
+it:Edizioni Piemme
+it:Fabbri
+it:Leggereditore
+it:Zona 42
+it:Delos
+it:Delos Digital
+it:Neri Pozza
+it:Marsilio
+it:Feltrinelli
+it:Il Saggiatore
+it:Sur
+it:E/O
+it:Sellerio
+it:Mursia
+it:Multiplayer Edizioni
+it:Mondadori Libri
+it:Rizzoli Libri
+it:Rizzoli Lizard
+it:Bur
+it:Magazzini Salani
+it:Adriano Salani
+it:TEA
+it:Tre60
+it:Corbaccio
+it:Garzanti
+it:Guanda
+it:Ponte alle Grazie
+it:Casini
+it:Edizioni Più
+it:Edizioni EL
+it:Edizioni Sonda
+it:Eclissi
+it:Plesio
+it:Dark Zone
+it:Asengard
+it:Mondadori Electa
+it:Editoriale Nord
+it:Urania
+it:Mondadori Strade Blu
+it:Rizzoli Fantasy
+it:Salani Editore
+it:Mondolibri
+it:Fanucci Editore
+it:Armenia Editore
+it:Newton & Compton

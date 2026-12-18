@@ -1,0 +1,29 @@
+name: Prova Google Books
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Prova rapida
+        run: python build_catalog.py --prova
+        env:
+          GOOGLE_BOOKS_KEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
+      - name: Salva il risultato
+        run: |
+          git config user.name "aevum-bot"
+          git config user.email "aevum-bot@users.noreply.github.com"
+          git add data/prova.md
+          git diff --cached --quiet || git commit -m "Prova Google Books"
+          git push
